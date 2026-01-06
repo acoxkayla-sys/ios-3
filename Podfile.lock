@@ -1,0 +1,160 @@
+PODS:
+  - AppAuth (1.7.6):
+    - AppAuth/Core (= 1.7.6)
+    - AppAuth/ExternalUserAgent (= 1.7.6)
+  - AppAuth/Core (1.7.6)
+  - AppAuth/ExternalUserAgent (1.7.6):
+    - AppAuth/Core
+  - AppReviewPlugin/Binary (1.3.1):
+    - GoNativeCore
+  - AuthPlugin/Binary (1.2.1):
+    - GoNativeCore
+  - BackgroundLocationPlugin/Binary (1.0.13):
+    - GoNativeCore
+  - BarcodeScanner (5.0.0)
+  - BarcodeScannerPlugin/Binary (1.2.0):
+    - BarcodeScanner (~> 5.0.0)
+    - GoNativeCore
+  - FBAEMKit (17.3.0):
+    - FBSDKCoreKit_Basics (= 17.3.0)
+  - FBSDKCoreKit (17.3.0):
+    - FBAEMKit (= 17.3.0)
+    - FBSDKCoreKit_Basics (= 17.3.0)
+  - FBSDKCoreKit_Basics (17.3.0)
+  - FBSDKLoginKit (17.3.0):
+    - FBSDKCoreKit (= 17.3.0)
+  - GoNativeCore (2.4.18):
+    - GoNativeCore/Binary (= 2.4.18)
+  - GoNativeCore/Binary (2.4.18)
+  - GoogleSignIn (6.2.4):
+    - AppAuth (~> 1.5)
+    - GTMAppAuth (~> 1.3)
+    - GTMSessionFetcher/Core (< 3.0, >= 1.1)
+  - GTMAppAuth (1.3.1):
+    - AppAuth/Core (~> 1.6)
+    - GTMSessionFetcher/Core (< 3.0, >= 1.5)
+  - GTMSessionFetcher/Core (2.3.0)
+  - HapticsPlugin/Binary (1.0.4):
+    - GoNativeCore
+  - MedianIcons (1.0.8)
+  - NativeContactsPlugin/Binary (1.0.11):
+    - GoNativeCore
+  - OneSignal/OneSignal (5.2.15):
+    - OneSignal/OneSignalCore
+    - OneSignal/OneSignalExtension
+    - OneSignal/OneSignalLiveActivities
+    - OneSignal/OneSignalNotifications
+    - OneSignal/OneSignalOSCore
+    - OneSignal/OneSignalOutcomes
+    - OneSignal/OneSignalUser
+  - OneSignal/OneSignalCore (5.2.15)
+  - OneSignal/OneSignalExtension (5.2.15):
+    - OneSignal/OneSignalCore
+    - OneSignal/OneSignalOutcomes
+  - OneSignal/OneSignalInAppMessages (5.2.15):
+    - OneSignal/OneSignalCore
+    - OneSignal/OneSignalNotifications
+    - OneSignal/OneSignalOSCore
+    - OneSignal/OneSignalOutcomes
+    - OneSignal/OneSignalUser
+  - OneSignal/OneSignalLiveActivities (5.2.15):
+    - OneSignal/OneSignalCore
+    - OneSignal/OneSignalOSCore
+    - OneSignal/OneSignalUser
+  - OneSignal/OneSignalLocation (5.2.15):
+    - OneSignal/OneSignalCore
+    - OneSignal/OneSignalNotifications
+    - OneSignal/OneSignalOSCore
+    - OneSignal/OneSignalUser
+  - OneSignal/OneSignalNotifications (5.2.15):
+    - OneSignal/OneSignalCore
+    - OneSignal/OneSignalExtension
+    - OneSignal/OneSignalOutcomes
+  - OneSignal/OneSignalOSCore (5.2.15):
+    - OneSignal/OneSignalCore
+  - OneSignal/OneSignalOutcomes (5.2.15):
+    - OneSignal/OneSignalCore
+  - OneSignal/OneSignalUser (5.2.15):
+    - OneSignal/OneSignalCore
+    - OneSignal/OneSignalNotifications
+    - OneSignal/OneSignalOSCore
+    - OneSignal/OneSignalOutcomes
+  - OneSignalV5Plugin/Binary (1.1.3):
+    - GoNativeCore
+    - OneSignal/OneSignal (~> 5.2.14)
+    - OneSignal/OneSignalInAppMessages (~> 5.2.14)
+    - OneSignal/OneSignalLocation (~> 5.2.14)
+  - SocialLoginPlugin/Binary (1.4.0):
+    - FBSDKCoreKit (~> 17.3.0)
+    - FBSDKLoginKit (~> 17.3.0)
+    - GoNativeCore
+    - GoogleSignIn (~> 6.2.4)
+  - SSZipArchive (2.6.0)
+
+DEPENDENCIES:
+  - AppReviewPlugin/Binary
+  - AuthPlugin/Binary
+  - BackgroundLocationPlugin/Binary
+  - BarcodeScannerPlugin/Binary
+  - GoNativeCore
+  - HapticsPlugin/Binary
+  - MedianIcons
+  - NativeContactsPlugin/Binary
+  - OneSignal/OneSignal (>= 5.0.0)
+  - OneSignal/OneSignalInAppMessages (>= 5.0.0)
+  - OneSignal/OneSignalLocation (>= 5.0.0)
+  - OneSignalV5Plugin/Binary
+  - SocialLoginPlugin/Binary
+  - SSZipArchive (~> 2.6.0)
+
+SPEC REPOS:
+  "git@github.com:gonativeio/gonative-specs.git":
+    - AppReviewPlugin
+    - AuthPlugin
+    - BackgroundLocationPlugin
+    - BarcodeScannerPlugin
+    - GoNativeCore
+    - HapticsPlugin
+    - MedianIcons
+    - NativeContactsPlugin
+    - OneSignalV5Plugin
+    - SocialLoginPlugin
+  trunk:
+    - AppAuth
+    - BarcodeScanner
+    - FBAEMKit
+    - FBSDKCoreKit
+    - FBSDKCoreKit_Basics
+    - FBSDKLoginKit
+    - GoogleSignIn
+    - GTMAppAuth
+    - GTMSessionFetcher
+    - OneSignal
+    - SSZipArchive
+
+SPEC CHECKSUMS:
+  AppAuth: d4f13a8fe0baf391b2108511793e4b479691fb73
+  AppReviewPlugin: 6b6af8220149f54253745153904e56b5520e4866
+  AuthPlugin: 6ff1ff493c6ee6cbc80f274ce8b12a599af005f0
+  BackgroundLocationPlugin: 766f9f3491f33d4861ea217969828e9cf81bd1e5
+  BarcodeScanner: 2f5a53198eae49dc39bf61f2c1f05c04e01ff72d
+  BarcodeScannerPlugin: 704770494ebd8eb7cf92a091cc538b62033565d0
+  FBAEMKit: 92f488a9c97208e2f6f01655750944d213fbc0b0
+  FBSDKCoreKit: 1be47a742ccdddf8dd85272c3953534214dc0f30
+  FBSDKCoreKit_Basics: fcafe75f7deeed1146d04ea51b45a69731e63c16
+  FBSDKLoginKit: ad0d6485feace32d65f407f6a288c4dfa8ec559c
+  GoNativeCore: 532caa3fd65f25cbb6166c06d2a0d0fb247afaee
+  GoogleSignIn: 5651ce3a61e56ca864160e79b484cd9ed3f49b7a
+  GTMAppAuth: 0ff230db599948a9ad7470ca667337803b3fc4dd
+  GTMSessionFetcher: 3a63d75eecd6aa32c2fc79f578064e1214dfdec2
+  HapticsPlugin: 68001e5bcf83f31ab27797e3237a132cfd2393de
+  MedianIcons: 3c9cd1c257123922fbb67997d33499ec68e08123
+  NativeContactsPlugin: 306cbb6cd259aa019e19889a6af30e9a1cf741a7
+  OneSignal: a5326239435ac82fad3e86f9c8d8c273a4435311
+  OneSignalV5Plugin: ac55ee89359ab9f501f5faa812b2f0cfcb94662b
+  SocialLoginPlugin: 1c212cd094b58ae2c948fd24c446d2b3ee8d3090
+  SSZipArchive: 8a6ee5677c8e304bebc109e39cf0da91ccef22ea
+
+PODFILE CHECKSUM: b95ca8af88697eebbcd24729eedf0232b9342f2e
+
+COCOAPODS: 1.16.2
